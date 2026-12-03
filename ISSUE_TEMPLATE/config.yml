@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://fellow.run/docs
+    about: Guides, references and decisions, the same as `bun fellow docs`.
+  - name: Security vulnerability
+    url: https://github.com/FellowFramework/fellow/security/advisories/new
+    about: Report security problems privately, never in a public issue.

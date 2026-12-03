@@ -1,0 +1,19 @@
+name: Feature request
+description: A problem Fellow should solve.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way today?
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: An idea for the solution
+  - type: textarea
+    id: agents
+    attributes:
+      label: How would an agent use it?
+      description: Fellow is agent-first. What would the CLI, JSON output or MCP tool look like?
