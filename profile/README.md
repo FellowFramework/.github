@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/license-MIT-64748B?style=flat-square" alt="MIT license">
 </p>
 
-**Fellow Framework** is an open-source, agent-first engineering platform for business applications. It runs on **Bun, Nitro 3, Vue 3 and PostgreSQL**, and it is built so that coding agents and people can change the same codebase safely: every command speaks JSON with stable exit codes, every change carries evidence, and the risky ones wait for a person.
+**Fellow Framework** is an open-source, agent-first engineering platform for business applications. It runs on **Bun, Nitro 3 and PostgreSQL**, with **Vue 3, Astro or React** on the front end, and it is built so that coding agents and people can change the same codebase safely: every command speaks JSON with stable exit codes, every change carries evidence, and the risky ones wait for a person.
 
 ```bash
 bunx @fellowframework/cli new my-app --template saas
@@ -48,7 +48,7 @@ bunx @fellowframework/cli new my-app --template saas
 ## FAQ
 
 **What is Fellow Framework?**
-An open-source TypeScript framework, MIT licensed, for modular multi-tenant business applications on Bun, Nitro 3, Vue 3 and PostgreSQL, designed to be operated by AI coding agents and people together.
+An open-source TypeScript framework, MIT licensed, for modular multi-tenant business applications on Bun, Nitro 3 and PostgreSQL, with Vue 3, Astro or React on the front end, designed to be operated by AI coding agents and people together.
 
 **What does "agent-first" mean here?**
 Everything a person can do through the framework, an agent can do through a machine-readable interface: JSON output and stable exit codes in the CLI, an MCP server, versioned docs and skills shipped inside the npm package, and checks that produce evidence instead of opinions.
