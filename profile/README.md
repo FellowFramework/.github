@@ -25,7 +25,7 @@ bunx @fellowframework/cli new my-app --template saas
 
 | Repository | What it is |
 |---|---|
-| [**fellow**](https://github.com/FellowFramework/fellow) | The framework: contracts, request pipeline, tenant isolation, CLI, MCP server, Vue and Astro integrations, `<fellow-ask>`. Published on npm as [`@fellowframework/*`](https://www.npmjs.com/org/fellowframework). |
+| [**fellow**](https://github.com/FellowFramework/fellow) | The framework: contracts, request pipeline, tenant isolation, CLI, MCP server (19 tools), Vue 3, React 19 (Inertia v3 + SSR) and Astro integrations, `<fellow-ask>` (11 languages), Web Operations Dashboard. Published on npm as [`@fellowframework/*`](https://www.npmjs.com/org/fellowframework). |
 | [**fellow.run**](https://github.com/FellowFramework/fellow.run) | The website and documentation at [fellow.run](https://fellow.run), and the reference example of Fellow with Astro on Cloudflare Workers. |
 
 ## Why Fellow
@@ -43,6 +43,7 @@ bunx @fellowframework/cli new my-app --template saas
 | Index of the documentation | https://fellow.run/llms.txt |
 | The whole documentation in one file | https://fellow.run/llms-full.txt |
 | Any docs page as Markdown | `https://fellow.run/docs/<topic>.md` |
+| Public docs & Stack Advisor MCP server | https://fellow.run/mcp |
 | MCP server inside a project | `bun fellow mcp` |
 
 ## FAQ
@@ -57,7 +58,7 @@ Everything a person can do through the framework, an agent can do through a mach
 Not yet. Fellow is in alpha (`1.0.0-alpha.N`); APIs may change before 1.0.0. The current status of every area is in the [framework README](https://github.com/FellowFramework/fellow#status).
 
 **Which front ends does it support?**
-Vue 3 pages over Inertia, Astro sites through `@fellowframework/astro`, and any other front end as an API client (see [React](https://fellow.run/docs/react)). `<fellow-ask>` is a web component and works in all of them.
+Vue 3 (`@fellowframework/vue`) and React 19 (`@fellowframework/react`) pages over Inertia v3 with opt-in SSR and hydration, Astro sites through `@fellowframework/astro`, or headless APIs. `<fellow-ask>` is a web component and works in all of them.
 
 **Who makes Fellow?**
 Fellow is developed by [Softagon Sistemas](https://softagon.com.br), with AI-assisted engineering under human architecture decisions, review and tests.
