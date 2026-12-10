@@ -10,6 +10,7 @@
   <a href="https://fellow.run"><img src="https://img.shields.io/badge/website-fellow.run-01B9E0?style=flat-square" alt="Website: fellow.run"></a>
   <a href="https://fellow.run/docs"><img src="https://img.shields.io/badge/docs-fellow.run%2Fdocs-00A3D7?style=flat-square" alt="Documentation"></a>
   <a href="https://www.npmjs.com/package/@fellowframework/cli"><img src="https://img.shields.io/npm/v/@fellowframework/cli/alpha?style=flat-square&color=FEA800&label=npm%20%40fellowframework" alt="npm version of @fellowframework/cli"></a>
+  <a href="https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md"><img src="https://img.shields.io/badge/1.0.0%20stable-March%2013%2C%202027-FEA800?style=flat-square" alt="1.0.0 stable — March 13, 2027"></a>
   <a href="https://fellow.run/llms.txt"><img src="https://img.shields.io/badge/for%20agents-llms.txt-FE682D?style=flat-square" alt="llms.txt for AI agents"></a>
   <img src="https://img.shields.io/badge/runtime-Bun-101827?style=flat-square&logo=bun&logoColor=F5F7FA" alt="Runs on Bun">
   <img src="https://img.shields.io/badge/license-MIT-64748B?style=flat-square" alt="MIT license">
@@ -21,11 +22,14 @@
 bunx @fellowframework/cli new my-app --template saas
 ```
 
+> **Save the date — Fellow Framework 1.0.0 Stable launches on March 13, 2027!**
+> The countdown is officially on. Jump into the pre-release today, build alongside your coding agents, and follow every milestone on the [Roadmap](https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md).
+
 ## Repositories
 
 | Repository | What it is |
 |---|---|
-| [**fellow**](https://github.com/FellowFramework/fellow) | The framework: contracts, request pipeline, tenant isolation, CLI, MCP server (19 tools), Vue 3, React 19 (Inertia v3 + SSR) and Astro integrations, `<fellow-ask>` (11 languages), Web Operations Dashboard. Published on npm as [`@fellowframework/*`](https://www.npmjs.com/org/fellowframework). |
+| [**fellow**](https://github.com/FellowFramework/fellow) | The framework: contracts, request pipeline, tenant isolation, CLI, MCP server (20 tools), Vue 3, React 19 (Inertia v3 + SSR) and Astro integrations, `<fellow-ask>` (11 languages), Web Operations Dashboard. Published on npm as [`@fellowframework/*`](https://www.npmjs.com/org/fellowframework) — **1.0.0 Stable launches March 13, 2027** ([Roadmap](https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md)). |
 | [**fellow.run**](https://github.com/FellowFramework/fellow.run) | The website and documentation at [fellow.run](https://fellow.run), and the reference example of Fellow with Astro on Cloudflare Workers. |
 
 ## Why Fellow
@@ -55,7 +59,7 @@ An open-source TypeScript framework, MIT licensed, for modular multi-tenant busi
 Everything a person can do through the framework, an agent can do through a machine-readable interface: JSON output and stable exit codes in the CLI, an MCP server, versioned docs and skills shipped inside the npm package, and checks that produce evidence instead of opinions.
 
 **Is it production ready?**
-Not yet. Fellow is in alpha (`1.0.0-alpha.N`); APIs may change before 1.0.0. The current status of every area is in the [framework README](https://github.com/FellowFramework/fellow#status).
+Almost there! Fellow is in pre-release (`1.0.0-alpha.N`) on the countdown to **Fellow 1.0.0 Stable on March 13, 2027** ([Roadmap](https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md)). APIs may still evolve before 1.0.0; the current status of every area is in the [framework README](https://github.com/FellowFramework/fellow#status).
 
 **Which front ends does it support?**
 Vue 3 (`@fellowframework/vue`) and React 19 (`@fellowframework/react`) pages over Inertia v3 with opt-in SSR and hydration, Astro sites through `@fellowframework/astro`, or headless APIs. `<fellow-ask>` is a web component and works in all of them.
