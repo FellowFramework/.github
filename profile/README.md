@@ -22,6 +22,8 @@
 bunx @fellowframework/cli new my-app --template saas
 ```
 
+**New:** [The case for Fellow](https://fellow.run/presentations/fellow-framework-case-for-fellow.pdf), a 19-slide presentation on why agent-written code needs contracts, evidence and tenant isolation, with the Bun 1.5, Bun AoT and Nitro 3 trackers read in detail. Also on [SlideShare](https://www.slideshare.net/slideshow/fellow-framework-safe-ai-written-code-on-bun-nitro-3-and-postgresql-rls/289606756).
+
 > **Save the date — Fellow Framework 1.0.0 Stable launches on March 13, 2027!**
 > The countdown is officially on. Jump into the pre-release today, build alongside your coding agents, and follow every milestone on the [Roadmap](https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md).
 
