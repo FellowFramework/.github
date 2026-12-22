@@ -31,7 +31,7 @@ bunx @fellowframework/cli new my-app --template saas
 
 | Repository | What it is |
 |---|---|
-| [**fellow**](https://github.com/FellowFramework/fellow) | The framework: contracts, request pipeline, tenant isolation, CLI, MCP server (20 tools), Vue 3, React 19 (Inertia v3 + SSR) and Astro integrations, `<fellow-ask>` (11 languages), Web Operations Dashboard. Published on npm as [`@fellowframework/*`](https://www.npmjs.com/org/fellowframework) — **1.0.0 Stable launches March 13, 2027** ([Roadmap](https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md)). |
+| [**fellow**](https://github.com/FellowFramework/fellow) | The framework: contracts, request pipeline, tenant isolation, CLI, MCP server (24 tools), Vue 3, React 19 (Inertia v3 + SSR) and Astro integrations, `<fellow-ask>` (11 languages), Web Operations Dashboard. Published on npm as [`@fellowframework/*`](https://www.npmjs.com/org/fellowframework) — **1.0.0 Stable launches March 13, 2027** ([Roadmap](https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md)). |
 | [**fellow.run**](https://github.com/FellowFramework/fellow.run) | The website and documentation at [fellow.run](https://fellow.run), and the reference example of Fellow with Astro on Cloudflare Workers. |
 
 ## Why Fellow
