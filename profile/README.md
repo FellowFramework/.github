@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://fellow.run"><img src="https://img.shields.io/badge/website-fellow.run-01B9E0?style=flat-square" alt="Website: fellow.run"></a>
   <a href="https://fellow.run/docs"><img src="https://img.shields.io/badge/docs-fellow.run%2Fdocs-00A3D7?style=flat-square" alt="Documentation"></a>
-  <a href="https://www.npmjs.com/package/@fellowframework/cli"><img src="https://img.shields.io/npm/v/@fellowframework/cli/alpha?style=flat-square&color=FEA800&label=npm%20%40fellowframework" alt="npm version of @fellowframework/cli"></a>
+  <a href="https://www.npmjs.com/package/@fellowframework/cli"><img src="https://img.shields.io/npm/v/@fellowframework/cli/beta?style=flat-square&color=FEA800&label=npm%20%40fellowframework" alt="npm version of @fellowframework/cli"></a>
   <a href="https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md"><img src="https://img.shields.io/badge/1.0.0%20stable-March%2013%2C%202027-FEA800?style=flat-square" alt="1.0.0 stable — March 13, 2027"></a>
   <a href="https://fellow.run/llms.txt"><img src="https://img.shields.io/badge/for%20agents-llms.txt-FE682D?style=flat-square" alt="llms.txt for AI agents"></a>
   <img src="https://img.shields.io/badge/runtime-Bun-101827?style=flat-square&logo=bun&logoColor=F5F7FA" alt="Runs on Bun">
@@ -61,7 +61,7 @@ An open-source TypeScript framework, MIT licensed, for modular multi-tenant busi
 Everything a person can do through the framework, an agent can do through a machine-readable interface: JSON output and stable exit codes in the CLI, an MCP server, versioned docs and skills shipped inside the npm package, and checks that produce evidence instead of opinions.
 
 **Is it production ready?**
-Almost there! Fellow is in pre-release (`1.0.0-alpha.N`) on the countdown to **Fellow 1.0.0 Stable on March 13, 2027** ([Roadmap](https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md)). APIs may still evolve before 1.0.0; the current status of every area is in the [framework README](https://github.com/FellowFramework/fellow#status).
+It is in beta (`1.0.0-beta.N`). Applications run in production on it, and nothing in the [public contract](https://fellow.run/docs/versioning) breaks on the way to **Fellow 1.0.0 Stable on March 13, 2027** ([Roadmap](https://github.com/FellowFramework/fellow/blob/main/ROADMAP.md)). Not done yet: a measurement with real agents, a module by an external author and a security review; the release candidate waits for them. The current status of every area is in the [framework README](https://github.com/FellowFramework/fellow#status).
 
 **Which front ends does it support?**
 Vue 3 (`@fellowframework/vue`) and React 19 (`@fellowframework/react`) pages over Inertia v3 with opt-in SSR and hydration, Astro sites through `@fellowframework/astro`, or headless APIs. `<fellow-ask>` is a web component and works in all of them.
